@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Campus Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🎓 Smart Campus Portal</h1>
+        <p>Welcome, Student!</p>
+    </header>
+
+    <nav>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#timetable">Timetable</a>
+        <a href="#attendance">Attendance</a>
+        <a href="#exams">Exams</a>
+        <a href="#notices">Notices</a>
+    </nav>
+
+    <main>
+
+        <!-- Dashboard -->
+        <section id="dashboard">
+            <h2>Dashboard</h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h3>📚 Subjects</h3>
+                    <p>6</p>
+                </div>
+
+                <div class="card">
+                    <h3>📊 Attendance</h3>
+                    <p id="attendanceValue">85%</p>
+                </div>
+
+                <div class="card">
+                    <h3>📝 Upcoming Exams</h3>
+                    <p>3</p>
+                </div>
+
+                <div class="card">
+                    <h3>📢 New Notices</h3>
+                    <p>4</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Timetable -->
+        <section id="timetable">
+            <h2>📅 Today's Timetable</h2>
+
+            <table>
+                <tr>
+                    <th>Time</th>
+                    <th>Subject</th>
+                    <th>Room</th>
+                </tr>
+
+                <tr>
+                    <td>9:00 AM</td>
+                    <td>Web Development</td>
+                    <td>Lab 1</td>
+                </tr>
+
+                <tr>
+                    <td>11:00 AM</td>
+                    <td>Data Structures</td>
+                    <td>Room 204</td>
+                </tr>
+
+                <tr>
+                    <td>2:00 PM</td>
+                    <td>Machine Learning</td>
+                    <td>Room 301</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Attendance -->
+        <section id="attendance">
+            <h2>📊 Attendance</h2>
+
+            <div class="attendance-box">
+                <p>Overall Attendance</p>
+
+                <div class="progress">
+                    <div id="progressBar">85%</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Exams -->
+        <section id="exams">
+            <h2>📝 Upcoming Exams</h2>
+
+            <ul>
+                <li>Web Development - 25 July 2026</li>
+                <li>Data Structures - 28 July 2026</li>
+                <li>Machine Learning - 31 July 2026</li>
+            </ul>
+        </section>
+
+        <!-- Notices -->
+        <section id="notices">
+            <h2>📢 College Notices</h2>
+
+            <div class="notice">
+                <h3>Internal Exam</h3>
+                <p>Internal examination schedule has been published.</p>
+            </div>
+
+            <div class="notice">
+                <h3>College Event</h3>
+                <p>Technical symposium registration is now open.</p>
+            </div>
+
+            <div class="notice">
+                <h3>Holiday Notice</h3>
+                <p>College will remain closed on Sunday.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Smart Campus Portal</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
